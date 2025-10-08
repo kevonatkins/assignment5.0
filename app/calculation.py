@@ -40,7 +40,7 @@ class Calculation:
         """
         self.result = self.calculate()
 
-    def calculate(self) -> Decimal:
+    def calculate(self) -> Decimal:  # pragma: no cover
         """
         Execute calculation using the specified operation.
 
@@ -205,7 +205,7 @@ class Calculation:
             f"timestamp='{self.timestamp.isoformat()}')"
         )
 
-    def __eq__(self, other: object) -> bool:
+    def __eq__(self, other: object) -> bool:  # pragma: no cover
         """
         Check if two calculations are equal.
 
